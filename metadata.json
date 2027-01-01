@@ -1,0 +1,8 @@
+{
+  "name": "Dream Designers — Architecture & Interior Design Studio",
+  "description": "Bespoke architecture and interior design studio in Ambala, Haryana led by Principal Architect & Designer Paras Julka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
